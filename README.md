@@ -1528,6 +1528,8 @@ Courses related to this subject.
 * [Web White Knight Labs: Offensive Development Practitioner Certification (ODPC) (≈$1000)](https://training.whiteknightlabs.com/certifications/offensive-development-practitioner-certification/) -> An intermediate-level, on-demand course meticulously crafted for cybersecurity professionals looking to elevate their offensive security skills.
 * [Web Dark Vortex: Malware On Steroids (≈$2500)](https://0xdarkvortex.dev/training-programs/malware-on-steroids/) -> The Malware On Steroids is the first course which is dedicated to building your own C2 Infrastructure and Payload. There are a lot of courses which focus on exploitation, reversing and other offensive stuff, but none of them focus on how you can build your own Command & Control Infra. This course focuses on a brief introduction towards Windows Internals followed by a full hands-on course on building a Command & Control architecture with different types of Initial Access payloads.
 * [Web Red Team Leaders: AV/EDR Evasion Practical Techniques (≈$10)](https://courses.redteamleaders.com/catalog) -> Advanced techniques to bypass modern Antivirus and EDR solutions through real-world offensive development strategies.
+* [SEKTOR7: RED TEAM Operator: Malware Development Advanced - Vol.2 ($249)](https://www.sektor7.institute/course/rto-md4) -> Advanced offensive security tool (OST) development focused on Windows kernel land and its inner workings. The course covers Direct Kernel Object Manipulations (DKOM), abusing handles and tokens for privilege escalation, silencing ETW telemetry, removing kernel callbacks, and obtaining or preserving READ+WRITE primitives while bypassing vulnerable driver blocklists.
+
 
 
 
